@@ -27,6 +27,8 @@ sudo apt-get install libsdl-image1.2 libsdl-image1.2-dev guile-1.8 \
 
 ./configure
 
+![./configure](https://pp.userapi.com/c845122/v845122472/57282/M9JNodUz7nU.jpg)
+
 make
 
 sudo make install
