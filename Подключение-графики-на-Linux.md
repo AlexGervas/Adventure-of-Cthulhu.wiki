@@ -9,7 +9,7 @@
 
 sudo apt-get install build-essential
 
-![Install build-essential](https://ibb.co/jCpfmJ)
+![Install build-essential](https://pp.userapi.com/c824409/v824409472/1403f1/1Aez-wVjNWU.jpg)
 
 3) Установим некоторые дополнительные пакеты, набрав
 
