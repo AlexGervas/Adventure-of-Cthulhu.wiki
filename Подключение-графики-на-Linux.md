@@ -39,6 +39,8 @@ sudo make install
 
 sudo cp /usr/local/lib/libgraph.* /usr/lib
 
+![sudo lib](https://pp.userapi.com/c845122/v845122472/572a9/USsWEGsDBpc.jpg)
+
 6) Теперь мы можем использовать #include<graphics.h>на платформе ubuntu
 
 Используйте следующую строку в своей программе:
