@@ -9,6 +9,8 @@
 
 sudo apt-get install build-essential
 
+![Install build-essential](https://ibb.co/jCpfmJ)
+
 3) Установим некоторые дополнительные пакеты, набрав
 
 sudo apt-get install libsdl-image1.2 libsdl-image1.2-dev guile-1.8 \
@@ -45,4 +47,8 @@ gcc main.c -o main -lgraph
 
 ./main
 
+Источник информации: 
 
+https://askubuntu.com/questions/525051/how-do-i-use-graphics-h-in-ubuntu
+
+https://www.youtube.com/watch?v=EJJbmujhu8w
