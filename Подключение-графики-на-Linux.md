@@ -19,6 +19,8 @@ sudo apt-get install libsdl-image1.2 libsdl-image1.2-dev guile-1.8 \
   libxext-dev x11proto-xext-dev libfreetype6 libaa1 libaa1-dev \
   libslang2-dev libasound2 libasound2-dev
 
+![Additional Packages](https://pp.userapi.com/c845122/v845122472/57264/sZm1mgxQhro.jpg)
+
 4) Теперь извлекаем загруженный libgraph-1.0.2.tar.gz файл.
 
 5) Переходим к извлеченной папке и выполняем следующую команду:
