@@ -53,7 +53,7 @@ initgraph(&gd,&gm,NULL);
 
 gcc main.c -o main -lgraph
 
-Для запуска типа
+Для запуска: 
 
 ./main
 
