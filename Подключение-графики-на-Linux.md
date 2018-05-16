@@ -22,6 +22,11 @@ sudo apt-get install libsdl-image1.2 libsdl-image1.2-dev guile-1.8 \
 5) Переходим к извлеченной папке и выполняем следующую команду:
 
 ./configure
+
 make
+
 sudo make install
+
 sudo cp /usr/local/lib/libgraph.* /usr/lib
+
+
