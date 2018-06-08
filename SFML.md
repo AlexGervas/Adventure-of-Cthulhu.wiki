@@ -7,3 +7,7 @@ SFML обеспечивает простой интерфейс для разр�
 Перед тем как начать, нужно пройти по ссылке:     https://www.sfml-dev.org/download/sfml/2.5.0/ (это официальный сайт) и скачать библиотеку.
 
 ![sfml](https://pp.userapi.com/c847218/v847218645/6c5d3/fWG6KRf2mZw.jpg)
+
+Далее сама установка:
+
+sudo apt-get install libsfml-dev
