@@ -38,4 +38,5 @@ g++ main.o -o sfml-app -L<путь-к-установке-SFML>/lib -lsfml-graphi
 
 ./sfml-app
 
+Источник информации:
 https://habr.com/post/279107/
