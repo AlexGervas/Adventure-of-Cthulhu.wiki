@@ -46,7 +46,15 @@ g++ main.o -o sfml-app -L<путь-к-установке-SFML>/lib -lsfml-graphi
 
 ![font](https://pp.userapi.com/c831109/v831109099/121a4c/69jxgcBHlYQ.jpg)
 
-https://www.sfml-dev.org/tutorials/2.5/graphics-text.php
+Вы также можете загрузить файл шрифта из памяти ( loadFromMemory) или из пользовательского потока ввода ( loadFromStream).
+
+SFML поддерживает наиболее распространенные форматы шрифтов. Полный список доступен в документации API.
+
+Это все, что вам нужно сделать. Как только ваш шрифт загружен, вы можете начать рисовать текст.
+
 
 Источник информации:
+
+https://www.sfml-dev.org/tutorials/2.5/graphics-text.php
+
 https://habr.com/post/279107/
