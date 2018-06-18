@@ -4,5 +4,5 @@
 
 Авторы проекта: [Кириенко Александра](https://github.com/AleksKirienko), [Онищенко Анастасия](https://github.com/MikeAirone), [Матафонов Иоанн](https://github.com/ZiNTeR16)
 
-Презентация: [Cthulhu](https://drive.google.com/open?id=14ossAfgj9tzQrPw8QJhWPa6GKpc1C1d1)
+Презентация: будет чуть позже
 
