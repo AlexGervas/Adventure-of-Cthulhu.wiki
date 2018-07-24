@@ -1,1 +1,1 @@
-# Home
+* [Home](https://github.com/AleksKirienko/Coursework/wiki)
