@@ -2,5 +2,5 @@
 
 Курсовая работа: Adventure of Cthulhu
 
-Авторы проекта: [Кириенко Александра](https://github.com/AleksKirienko), [Онищенко Анастасия](https://github.com/MikeAirone), [Матафонов Иоанн](https://github.com/ZiNTeR16)
+Авторы проекта: [Гервас Александра](https://github.com/AleksKirienko), [Онищенко Анастасия](https://github.com/MikeAirone), [Матафонов Иоанн](https://github.com/ZiNTeR16)
 
